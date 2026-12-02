@@ -1,6 +1,6 @@
 # About Varun Sharma
 
-**Web3 security researcher.** 🥇 1st place · 10× top-10 finishes · **35 High** and **41 Medium** severity vulnerabilities across 14 public competitions, alongside private engagements with the [CD Security](https://cdsecurity.io/) team. Mathematics and Computing background. Also selected for Cantina Fellowship. Successfully Completed Cohort 5 of [Rektoff bootcamp](https://x.com/rektoff_xyz) as well. Successfully completed yAudit AI + Blockchain Security Fellowship [yBorg](https://yaudit.dev/yborg).
+**Web3 security researcher.** 🥇 1st place · 10× top-10 finishes · **36 High** and **41 Medium** severity vulnerabilities across 14 public competitions, alongside private engagements with the [CD Security](https://cdsecurity.io/) team. Mathematics and Computing background. Also selected for Cantina Fellowship. Successfully Completed Cohort 5 of [Rektoff bootcamp](https://x.com/rektoff_xyz) as well. Successfully completed yAudit AI + Blockchain Security Fellowship [yBorg](https://yaudit.dev/yborg).
 
 Interested in working together? DM me [@VarunSh10464530](https://x.com/VarunSh10464530) or email [vsharma4394@gmail.com](mailto:vsharma4394@gmail.com).
 
@@ -28,7 +28,7 @@ Protocol names link to the contest page; the last column links to my write-ups f
 
 ## 🔒 Private Audits
 
-| ID | Protocol | Lang – Ecosystem | Description | Provider | Findings | Report |
+| ID | Protocol | Lang – Ecosystem | Description | Provider | Date | Findings | Report |
 | --- | --- | --- | --- | --- | --- | --- |
 | 01 | OlympusX (2nd follow-up) | Solidity – EVM (Uniswap v4) | Follow-up review of the deflationary yield protocol - custom Uniswap v4 hooks for dynamic taxation, epoch-based limit orders, and multi-channel revenue routing | [CD Security](https://cdsecurity.io/) | TBA |⏳|
 | 02 | Beezie | Rust – Solana(Anchor)| Solana Anchor marketplace for Metaplex Core NFTs - fixed-price listings via delegate-based escrow, up-front-funded bids in a program-owned escrow, and Metaplex Core royalty enforcement at settlement, with admin/operator moderation controls.| [CD Security](https://cdsecurity.io/) | 1M/6L |[🧾](https://github.com/CDSecurity/audits/blob/f3275c48466a8854c2ef40cfc6a203c0d522cba2/audit%20reports/Beezie_Marketplace_Report.pdf)| 
