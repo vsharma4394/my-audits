@@ -1,6 +1,6 @@
 # About Varun Sharma
 
-**Web3 security researcher.** 🥇 1st place · 10× top-10 finishes · **35 High** and **41 Medium** severity vulnerabilities across 14 public competitions, alongside private engagements with the [CD Security](https://cdsecurity.io/) team. Mathematics and Computing background. Also selected for Cantina Fellowship. Successfully Completed Cohort 5 of [Rektoff bootcamp](https://x.com/rektoff_xyz) as well. Successfully completed yAudit AI + Blockchain Security Fellowship[yBorg](https://yaudit.dev/yborg).
+**Web3 security researcher.** 🥇 1st place · 10× top-10 finishes · **35 High** and **41 Medium** severity vulnerabilities across 14 public competitions, alongside private engagements with the [CD Security](https://cdsecurity.io/) team. Mathematics and Computing background. Also selected for Cantina Fellowship. Successfully Completed Cohort 5 of [Rektoff bootcamp](https://x.com/rektoff_xyz) as well. Successfully completed yAudit AI + Blockchain Security Fellowship [yBorg](https://yaudit.dev/yborg).
 
 Interested in working together? DM me [@VarunSh10464530](https://x.com/VarunSh10464530) or email [vsharma4394@gmail.com](mailto:vsharma4394@gmail.com).
 
