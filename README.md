@@ -29,7 +29,7 @@ Protocol names link to the contest page; the last column links to my write-ups f
 ## 🔒 Private Audits
 
 | ID | Protocol | Lang – Ecosystem | Description | Provider | Findings | Report | Date |
-| --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | 01 | OlympusX (2nd follow-up) | Solidity – EVM (Uniswap v4) | Follow-up review of the deflationary yield protocol - custom Uniswap v4 hooks for dynamic taxation, epoch-based limit orders, and multi-channel revenue routing | [CD Security](https://cdsecurity.io/) | TBA |⏳| June 2026 |
 | 02 | Beezie | Rust – Solana(Anchor)| Solana Anchor marketplace for Metaplex Core NFTs - fixed-price listings via delegate-based escrow, up-front-funded bids in a program-owned escrow, and Metaplex Core royalty enforcement at settlement, with admin/operator moderation controls.| [CD Security](https://cdsecurity.io/) | 1M/6L |[🧾](https://github.com/CDSecurity/audits/blob/f3275c48466a8854c2ef40cfc6a203c0d522cba2/audit%20reports/Beezie_Marketplace_Report.pdf)| July 2026|
 | 03 | OlympusX (follow-up) | Solidity – EVM (Uniswap v4) | Follow-up review of the deflationary yield protocol -custom Uniswap v4 hooks for dynamic taxation, epoch-based limit orders, and multi-channel revenue routing | [CD Security](https://cdsecurity.io/) | 1H/2M/4L | [🧾](https://github.com/CDSecurity/audits/blob/f3275c48466a8854c2ef40cfc6a203c0d522cba2/audit%20reports/OlympusX_Followup_Report.pdf)  | May 2026 |
